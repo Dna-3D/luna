@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animations - Luna Ink</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">Luna Ink</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="stories.html">Stories</a></li>
+      <li><a href="novels.html">Novels</a></li>
+      <li><a href="animations.html">Animations</a></li>
+    </ul>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <h1>Animations</h1>
+    <div class="search-bar">
+      <input type="text" placeholder="Search animations...">
+      <button>🔍</button>
+    </div>
+  </section>
+
+  <!-- Featured Animation -->
+  <section class="section">
+    <h2>Featured Animation</h2>
+    <div class="featured-animation">
+      <div class="card animation-card featured-card" data-category="fantasy">
+        <img src="https://source.unsplash.com/random/800x400/?animation,fantasy" alt="Featured Animation">
+        <div class="play-overlay"></div>
+        <div class="card-content">
+          <h3>The Crystal Kingdom</h3>
+          <div class="card-meta">
+            <span>12 episodes • 45 min each</span>
+            <span>5.2K views</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter Tabs -->
+  <div class="filter-tabs">
+    <div class="tab active" data-filter="all">All</div>
+    <div class="tab" data-filter="fantasy">Fantasy</div>
+    <div class="tab" data-filter="sci-fi">Sci-Fi</div>
+    <div class="tab" data-filter="adventure">Adventure</div>
+    <div class="tab" data-filter="comedy">Comedy</div>
+    <div class="tab" data-filter="drama">Drama</div>
+  </div>
+
+  <!-- Animations Grid -->
+  <section class="section">
+    <div class="card-grid">
+      <div class="card animation-card" data-category="fantasy">
+        <img src="https://source.unsplash.com/random/400x300/?animation,fantasy" alt="Fantasy Animation">
+        <div class="play-overlay"></div>
+        <div class="card-content">
+          <h3>The Crystal Kingdom</h3>
+          <div class="card-meta">
+            <span>12 episodes • 45 min each</span>
+            <span>5.2K views</span>
+          </div>
+        </div>
+      </div>
+      <div class="card animation-card" data-category="sci-fi">
+        <img src="https://source.unsplash.com/random/400x300/?animation,sci-fi" alt="Sci-Fi Animation">
+        <div class="play-overlay"></div>
+        <div class="card-content">
+          <h3>Neon Horizons</h3>
+          <div class="card-meta">
+            <span>8 episodes • 30 min each</span>
+            <span>3.8K views</span>
+          </div>
+        </div>
+      </div>
+      <div class="card animation-card" data-category="adventure">
+        <img src="https://source.unsplash.com/random/400x300/?animation,adventure" alt="Adventure Animation">
+        <div class="play-overlay"></div>
+        <div class="card-content">
+          <h3>Jungle Quest</h3>
+          <div class="card-meta">
+            <span>15 episodes • 25 min each</span>
+            <span>7.1K views</span>
+          </div>
+        </div>
+      </div>
+      <div class="card animation-card" data-category="comedy">
+        <img src="https://source.unsplash.com/random/400x300/?animation,comedy" alt="Comedy Animation">
+        <div class="play-overlay"></div>
+        <div class="card-content">
+          <h3>Silly Adventures</h3>
+          <div class="card-meta">
+            <span>20 episodes • 15 min each</span>
+            <span>9.3K views</span>
+          </div>
+        </div>
+      </div>
+      <div class="card animation-card" data-category="drama">
+        <img src="https://source.unsplash.com/random/400x300/?animation,drama" alt="Drama Animation">
+        <div class="play-overlay"></div>
+        <div class="card-content">
+          <h3>Heartstrings</h3>
+          <div class="card-meta">
+            <span>10 episodes • 50 min each</span>
+            <span>4.5K views</span>
+          </div>
+        </div>
+      </div>
+      <div class="card animation-card" data-category="fantasy">
+        <img src="https://source.unsplash.com/random/400x300/?animation,magic" alt="Fantasy Animation">
+        <div class="play-overlay"></div>
+        <div class="card-content">
+          <h3>Mystic Tales</h3>
+          <div class="card-meta">
+            <span>14 episodes • 40 min each</span>
+            <span>6.7K views</span>
+          </div>
+        </div>
+      </div>
+      <div class="card animation-card" data-category="sci-fi">
+        <img src="https://source.unsplash.com/random/400x300/?animation,robot" alt="Sci-Fi Animation">
+        <div class="play-overlay"></div>
+        <div class="card-content">
+          <h3>Robo Chronicles</h3>
+          <div class="card-meta">
+            <span>16 episodes • 35 min each</span>
+            <span>8.2K views</span>
+          </div>
+        </div>
+      </div>
+      <div class="card animation-card" data-category="adventure">
+        <img src="https://source.unsplash.com/random/400x300/?animation,pirate" alt="Adventure Animation">
+        <div class="play-overlay"></div>
+        <div class="card-content">
+          <h3>Pirate's Odyssey</h3>
+          <div class="card-meta">
+            <span>18 episodes • 28 min each</span>
+            <span>7.8K views</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section newsletter">
+        <h3>Stay Updated</h3>
+        <p>Subscribe to our newsletter for the latest stories and updates.</p>
+        <input type="email" placeholder="Enter your email">
+        <button class="btn btn-primary">Subscribe</button>
+      </div>
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="YouTube">📺</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="stories.html">Stories</a></li>
+          <li><a href="novels.html">Novels</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Luna Ink. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
